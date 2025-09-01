@@ -1,0 +1,23 @@
+2025-08-29 15:35:10,837 [INFO] Inga nya rader att spara.
+2025-08-29 15:36:09,082 [INFO] Skriptet avbröts med ESC innan starttid.
+2025-08-29 15:36:29,892 [INFO] Inga nya rader att spara.
+2025-08-29 15:50:40,984 [INFO] Skriptet avbröts med ESC innan starttid.
+2025-09-01 09:00:01,026 [INFO] 34 nya rader sparades (senaste i DB var: 2025-08-29 15:00)
+2025-09-01 10:25:22,689 [INFO] 1 nya rader sparades (senaste i DB var: 2025-09-01 09:00)
+2025-09-01 12:32:19,390 [ERROR] Fel vid hämtning av väderdata
+Traceback (most recent call last):
+  File "c:\Users\Alvin\OneDrive\Dokument\Python_DS24\Avancerad_Python\Kunskapskontroll1.py", line 113, in hamta_data
+    return df[["datetime", "date", "time", "temp"]]
+           ~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alvin\anaconda3\envs\DS24\Lib\site-packages\pandas\core\frame.py", line 4108, in __getitem__
+    indexer = self.columns._get_indexer_strict(key, "columns")[1]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alvin\anaconda3\envs\DS24\Lib\site-packages\pandas\core\indexes\base.py", line 6200, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+  File "C:\Users\Alvin\anaconda3\envs\DS24\Lib\site-packages\pandas\core\indexes\base.py", line 6252, in _raise_if_missing
+    raise KeyError(f"{not_found} not in index")
+KeyError: "['temp'] not in index"
+2025-09-01 12:33:17,739 [INFO] 37 nya rader sparades (senaste i DB var: None)
+2025-09-01 12:34:05,281 [INFO] Inga nya rader att spara.
+2025-09-01 13:33:48,271 [INFO] 1 nya rader sparades (senaste i DB var: 2025-09-01 12:00)
+2025-09-01 13:46:56,702 [INFO] Inga nya rader att spara.
